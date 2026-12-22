@@ -32,7 +32,7 @@
 ```ini
 aditya@innodaredevil
 ────────────────────
-OS         : Arch / Kali / Ubuntu / Linux Mint / Windows
+OS         : Arch / Kali / Ubuntu / Linux Mint / Windows / macOS
 Role       : Full-Stack & Systems Engineer • Founder @ InnoDareDevil
 Education  : B.E. Computer Science & Engineering (2023)
 Stacks     : TypeScript • C# • Node/NestJS • Next/React • Angular • Java/Spring • Python
