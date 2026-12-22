@@ -221,7 +221,11 @@ flowchart LR
 ## 📊 GitHub Telemetry &amp; Activity
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/adityakalambe01/adityakalambe01/output/snake.svg" alt="Contribution Snake Animation" />
+  <picture data-importer="pacman">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adityakalambe01/adityakalambe01/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adityakalambe01/adityakalambe01/pacman-output/pacman-contribution-graph.svg?game=pacman">
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/adityakalambe01/adityakalambe01/pacman-output/pacman-contribution-graph.svg?game=pacman">
+  </picture>
 
   <br /><br />
 
