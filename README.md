@@ -1,4 +1,4 @@
-<p align="center">
+<p align="center"> 
   <img src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,40:0f172a,80:0e7490,100:06b6d4&height=210&section=header&text=ADITYA%20KALAMBE&fontSize=56&fontColor=e0f2fe&fontAlignY=38&animation=twinkling&desc=InnoDareDevil%20%7C%20Systems%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20Applied%20AI%2FRAG%20%E2%80%A2%20E2EE%20Architecture&descAlignY=63&descSize=16&descColor=67e8f9" width="100%" alt="Aditya Kalambe - InnoDareDevil Banner" />
 </p>
 
